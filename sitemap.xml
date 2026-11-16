@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://help.inversehub.com/docs/changelog/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-13</lastmod>
   </url>
   <url>
     <loc>https://help.inversehub.com/account/</loc>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://help.inversehub.com/clients/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-13</lastmod>
   </url>
   <url>
     <loc>https://help.inversehub.com/modelers/compliance/</loc>
@@ -41,20 +41,20 @@
     <lastmod>2026-10-26</lastmod>
   </url>
   <url>
-    <loc>https://help.inversehub.com/</loc>
-    <lastmod>2026-10-26</lastmod>
-  </url>
-  <url>
     <loc>https://help.inversehub.com/reference/</loc>
     <lastmod>2026-10-20</lastmod>
   </url>
   <url>
-    <loc>https://help.inversehub.com/modelers/</loc>
+    <loc>https://help.inversehub.com/get-started/</loc>
+    <lastmod>2026-10-20</lastmod>
+  </url>
+  <url>
+    <loc>https://help.inversehub.com/</loc>
     <lastmod>2026-10-26</lastmod>
   </url>
   <url>
-    <loc>https://help.inversehub.com/get-started/</loc>
-    <lastmod>2026-10-20</lastmod>
+    <loc>https://help.inversehub.com/modelers/</loc>
+    <lastmod>2026-10-26</lastmod>
   </url>
   <url>
     <loc>https://help.inversehub.com/modelers/prepare-model-output/</loc>
@@ -62,11 +62,11 @@
   </url>
   <url>
     <loc>https://help.inversehub.com/modelers/projects-and-phases/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-11-13</lastmod>
   </url>
   <url>
     <loc>https://help.inversehub.com/reviewers/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-13</lastmod>
   </url>
   <url>
     <loc>https://help.inversehub.com/get-started/set-up/</loc>
@@ -75,6 +75,10 @@
   <url>
     <loc>https://help.inversehub.com/modelers/share/</loc>
     <lastmod>2026-11-11</lastmod>
+  </url>
+  <url>
+    <loc>https://help.inversehub.com/modelers/simreader-tools/</loc>
+    <lastmod>2026-11-13</lastmod>
   </url>
   <url>
     <loc>https://help.inversehub.com/reference/simreader-units/</loc>
