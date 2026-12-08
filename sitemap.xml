@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://help.inversehub.com/docs/changelog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://help.inversehub.com/account/</loc>
@@ -70,7 +70,7 @@
   </url>
   <url>
     <loc>https://help.inversehub.com/reviewers/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://help.inversehub.com/get-started/set-up/</loc>
@@ -90,7 +90,7 @@
   </url>
   <url>
     <loc>https://help.inversehub.com/modelers/simreader/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://help.inversehub.com/docs/technical-support/</loc>
@@ -98,6 +98,6 @@
   </url>
   <url>
     <loc>https://help.inversehub.com/troubleshooting/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>
